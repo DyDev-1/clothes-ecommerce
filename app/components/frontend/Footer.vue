@@ -8,7 +8,7 @@
             <div class="relative ml-auto w-full desktop:w-auto">
     <!-- Search Icon -->
               <Icon name="mdi:email" class="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-500 text-lg" />
-            <input type="email" class="rounded-[62px] bg-gray px-11 outline-none w-full py-2"
+            <input type="email" class="rounded-[62px] bg-gray px-16 outline-none w-full py-2"
             placeholder="Search for products...">
             </div>
             <button class="ml-auto text-black bg-white rounded-2xl px-14 py-2 w-full desktop:w-auto">Subscribe t Newsletter</button>

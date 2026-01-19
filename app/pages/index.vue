@@ -101,12 +101,12 @@ const onSlideChange = (swiper: any) => {
           disableOnInteraction: false,
         }"
       >
-        <SwiperSlide v-for="slide in 10" :key="slide">
-          <div class="bg-gray  px-5 desktop:container flex flex-col md:flex-row gap-6">
+        <SwiperSlide v-for="slide in 10" :key="slide" class="bg-gray">
+          <div class="px-5  desktop:container flex flex-col lg:flex-row items-center gap-4 sm:gap-6 lg:gap-8 py-8 sm:py-10 lg:py-12">
             <!-- Text Section -->
-            <div class="w-full md:w-1/3 flex flex-col justify-center">
+            <div class="w-full lg:w-1/2 xl:w-2/5 flex flex-col justify-center">
               <p
-                class="font-Poppins text-4xl md:text-6xl font-bold leading-tight"
+                class="font-Poppins text-5xl md:text-5xl font-bold leading-tight"
               >
                 FIND CLOTHES THAT MATCH YOUR STYLE
               </p>

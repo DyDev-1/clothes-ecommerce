@@ -21,7 +21,7 @@ export default {
     },
     container: {
       center: true,
-      padding: '10rem'
+      padding: '5rem'
     }
 
   },

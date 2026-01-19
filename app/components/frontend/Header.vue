@@ -22,8 +22,8 @@ onBeforeUnmount(() => {
 });
 </script>
 <template>
-  <header class="py-4 border-b">
-    <nav class="flex justify-between px-5 desktop:container items-center">
+  <header class="px-5 py-4 border-b">
+    <nav class="flex justify-between desktop:container items-center">
      <div class="flex gap-2">
       <Icon name="ic:round-menu-open" class="text-[30px] block desktop:hidden" @click="toggleMenu"/>
       <NuxtLink to="/">
